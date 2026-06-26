@@ -1,0 +1,212 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<!-- Mirrored from www.highyield.co.in/cms/cms-login.php by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 06 Feb 2025 12:16:07 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link href="../lms/SpryAssets/SpryTabbedPanels2.css" rel="stylesheet" type="text/css" />
+<link href="nwbcss/cms-loginstyles.css" rel="stylesheet" type="text/css" />
+<link href="../lms/index-login-style.css" rel="stylesheet" type="text/css" />
+<!--[if IE 8]>
+<link rel="stylesheet" type="text/css" href="ie.css" />
+<![endif]-->
+<!--[if IE 7]>
+<link rel="stylesheet" type="text/css" href="ie.css" />
+<![endif]-->
+<!--[if IE 6]>
+<link rel="stylesheet" type="text/css" href="ie.css" />
+<![endif]-->
+<!--[if IE]><link rel="shortcut icon" href="" type="image/x-icon" /><![endif]-->
+<!--<link rel="shortcut icon" href="https://www.shiftwave.com/crm/assets/img/favicon.ico" type="image/x-icon" />-->
+<link rel="shortcut icon" href="../members/testingwebsite361/favicon/favicon.ico" type="image/x-icon" />
+<title >Content Management System</title>
+<script type="text/javascript">
+WebFontConfig = {
+google: { families: [ 'Open+Sans::latin' ] }
+};
+(function() {
+var wf = document.createElement('script');
+wf.src = ('https:' == document.location.protocol ? 'https' : 'http') +
+'://ajax.googleapis.com/ajax/libs/webfont/1/webfont.js';
+wf.type = 'text/javascript';
+wf.async = 'true';
+var s = document.getElementsByTagName('script')[0];
+s.parentNode.insertBefore(wf, s);
+})(); 
+</script>
+<style>
+
+input[type=checkbox].css-showcheckbox.csspassword {
+display:none;
+}
+input[type=checkbox].csspassword {
+display:none;
+}
+
+input[type=checkbox].css-showcheckbox + label.css-label2 {
+padding-left:30px;
+height:38px;
+display:inline-block;
+line-height:38px;
+background-repeat:no-repeat;
+background-position: 0 0;
+vertical-align:middle;
+cursor:pointer;
+}
+input[type=checkbox].csspassword + label.css-label3 {
+padding-left:36px;
+height:34px;
+display:inline-block;
+line-height:34px;
+background-repeat:no-repeat;
+background-position: 0 0;
+vertical-align:middle;
+cursor:pointer; font-weight:normal;
+}
+input[type=checkbox].css-showcheckbox:checked + label.css-label2 {
+background-position: 0 -38px;
+}
+input[type=checkbox].csspassword:checked + label.css-label3 {
+background-position: 0 -34px;
+}
+.css-label2{
+background-image:url(images/login-checkbox-new.html);
+}
+.css-label3{
+background-image:url(images/check-box-password-flat.png);
+}
+
+.loginpopinndiv{width:326px; margin:auto;}
+.radioBtnLogin{font-family:Helvetica, Arial, sans-serif; font-size:16px; color:#333333;}
+.inncntBlkLoginDiv{background:#ffffff; padding:10px; }
+.textBoxloginNew{border: 1px solid #D7D7D7; padding: 8px 5px; color: #666; font-size: 14px;}
+.inncntBlkLoginDiv span{color:#666666; font-size:12px; font-family:Helvetica, Arial, sans-serif; padding:10px 5px; display:block;
+background:#f5f5f5; margin:5px 0px 0px 0px;}
+#tabbedIndex {color: #333; padding: 8px 30px; font-family:Helvetica, Arial, sans-serif; font-weight:500;}
+
+.passworddiv-validation{
+border: 1px solid #cc0000;height: 35px;width: 220px;-webkit-border-top-left-radius: 8px;-webkit-border-bottom-left-radius: 8px;-moz-border-radius-topleft: 8px;-moz-border-radius-bottomleft: 8px;border-top-left-radius: 8px;border-bottom-left-radius: 8px;
+}
+
+</style>
+<script type="text/javascript" src="../lms/jquery-1.7.1.min.js"></script>
+<script type="text/javascript" src="cms-index-login24e6.js?v=160419"></script>
+<script type="text/javascript" src="../lms/SpryAssets/SpryTabbedPanels.js"></script>
+</head>
+<body>
+<!-- Container Starts Here -->
+	<div class="login-container">
+	<!--/members/newwebsitebuilder/avatar/thumbs/<?php// echo $mainnav_logo_res['setting_content']; ?>-->
+		<!--<a href="" target="_blank"><img src="https://www.shiftwave.com/crm/assets/img/logo/logo.png" border="0"  /></a>-->
+		
+		<a href="../index.html" target="_blank"><img src="../members/testingwebsite361/avatar/thumbs/logo_1690359212.png" border="0"  style="max-height:60px;"/></a>
+		<div class="headingTxt" >Content Management System</div>
+		<div class="logindiv">
+			<form action="#" method="post" name="form"  >
+				<div class="loginboxinnDiv">
+					<div id="success_msg" style="text-align:center; display:none;" class="login-success-msg"></div>
+					<div id="lmsusernameerr" style="text-align:center;display:none;" class="login-error-msg">Please Enter Email</div>
+					<div id="lmsusernameerr3" style="text-align:center;display:none;"  class="login-error-msg">Please Enter Valid Email</div>
+					<div id="lmsusernameerr2" style="text-align:center;display:none; "  class="login-error-msg">No user exists with this Email.</div>
+					<div id="loading" align="center"></div>
+									<ul>
+						<li id="textfield1" >Username<br />
+							<input name="username" type="text"  id="username"  value=""  class="textboxlogin" onFocus="document.getElementById('username').style.borderColor=''"/>
+						</li>
+						<li id="textfield2" >Password<br />
+							<div style="background:#ffffff; height:47px; width:100%;">
+								<table width="100%" border="0" cellspacing="0" cellpadding="0">
+									<tr>
+										<td width="75%" align="center" valign="middle" style="border:1px solid #cecece;">
+											<div class="passwordDiv" id="passworddiv" style="width:96%;">
+                                            <input name="password" type="password"  id="password" value=""  class="textboxlogin-password" onFocus="document.getElementById('password').style.borderColor=''; $('#passworddiv').removeClass('passworddiv-validation');" style="padding:3px 0px; width:92%;" />
+                                            </div>
+										</td>
+										<td width="25%" align="center" valign="middle" class="passwrd-show" bgcolor="#1d88dc" style="background:#16bcb6">
+											<input type="checkbox" name="showpwd" id="showpwd" class="csspassword"   />
+											<label for="showpwd"  class="css-label3">Show</label>
+										</td>
+									</tr>
+								</table>              
+							</div>
+						</li>
+						<li id="textfield3" >Security Code<br />
+							<div style="width:48%; float:left; padding:0px 5px 10px 0px;">
+								<input name="security_code"  maxlength="5" type="text" id="security_code"  value="" class="textboxlogin" onFocus="document.getElementById('security_code').style.borderColor=''" />
+								<input type="hidden" name="logincount" id="logincount" value="0" />
+							</div>
+							<div style="width:40%; float:left; margin:5px 0px 0px 5px;">
+								<table width="100%" border="0" cellspacing="0" cellpadding="0">
+									<tr>
+										<td width="50%" align="left" valign="middle"><img border="0" id="captcha" src="../captcha/image-lms.png" alt="captcha" /></td>
+										<td width="50%" align="left" valign="middle"><a href="JavaScript: new_captcha();" ><img border="0" alt="" width="24" height="24" src="../captcha/refresh2.png" align="bottom" style="padding-left:5px;" /></a></td>
+									</tr>
+								</table>
+							</div>
+						</li>
+						<li style="display:none;" id="email">
+						<div id="TabbedPanels1" class="TabbedPanels">
+							<ul class="TabbedPanelsTabGroup">
+								<li class="TabbedPanelsTab" id="tabbedIndex" tabindex="0" style="outline:0;" onclick="radiobtnactive(1)">User</li>
+								<li class="TabbedPanelsTab" id="tabbedIndex" tabindex="0" style="outline:0;" onclick="radiobtnactive(2)">Admin</li>
+							</ul>
+							<div class="TabbedPanelsContentGroup" style="background-color: #ededed;">
+								<div class="TabbedPanelsContent">
+									<div class="inncntBlkLoginDiv">
+										<input name="lmsusername" class="textBoxloginNew" id="lmsusername" value="Enter Your Registered Email" onfocus="if(this.value==this.defaultValue)this.value='';this.style.borderColor='';" onblur="if(this.value=='')this.value=this.defaultValue;" onkeypress="return runPasswordScript(event)" style="width: 96%; " type="text">
+										<span><strong style="color:#cc0000;">Note :</strong> Above email will receive login credentials.</span>
+									</div>
+								</div>
+								<div class="TabbedPanelsContent">
+									<div class="inncntBlkLoginDiv">
+										<input name="lmsadminname" class="textBoxloginNew" id="lmsadminname" value="gra****@gmail.com    " onfocus="if(this.value==this.defaultValue)this.value='';" onblur="if(this.value=='')this.value=this.defaultValue;" style="width: 96%;" type="text" disabled="disabled">
+										<span><strong style="color:#cc0000;">Note :</strong> Above email will receive login credentials.</span>
+									</div>
+								</div>
+							</div>
+						</div>
+						</li>
+						<input type="hidden" value="1" id="hiddenactiveval"/>
+						<li id="LoginLi"><input name="submit" type="submit" class="loginDivBtn" style="background: #16bcb6; border: #16bcb6;" id="button" value="Login"  onClick="return validate_form();"/></li>
+						<li style="display:none;" id="subm"><input name="button" style="background: #16bcb6; border: #16bcb6;" type="button" class="loginDivBtn" id="subm" value="Submit" onClick="LmsUserforgot();"/></li>
+						<li style="display:none;" id="canc"><input name="cancel" style="background: #16bcb6; border: #16bcb6;" type="button" class="loginDivBtn"  id="canc" value="Cancel" onClick="forgotpassmailhide()"/></li>
+					</ul>
+				</div>
+				<div class="forgetpasswordDIv" id="getbox2">
+					<div class="keepmesignIn" style="width:300px; margin:auto;">
+						<div class="keepmetxtdiv">
+							<input type="checkbox" name="keepsignedin" id="checkbox" value="keepsignedin" tabindex="3" class="css-checkbox"  />
+							<label for="checkbox" class="css-label"><span class="keepmetxt" style="color: #16bcb6">Remember Me</span></label>
+						</div>
+					</div>
+					<div class="loginboxinnDiv">
+                    <input name="getbox" type="button" id="getbox" class="forgetpaswrdbtn" value="Need Help?" style="color: #16bcb6" onClick="forgotpassmailshow();" style="border-radius:0px;"  />
+                    </div>
+				</div>
+				<input type="hidden" name="verifyHuman" id="verifyHuman" value="shift!&XYZ" />
+				<input type="hidden" name="spamRestrict1" id="spamRestrict1" value="62a179496f19243c948b2965788c5d16" />
+				<input type="hidden" name="spamRestrict2" id="spamRestrict2" value="61d5c8875692b849c34291f694971a26" />
+				<input type="hidden" name="spamRestrict3" id="spamRestrict3" value="" />
+			</form>
+		</div>   
+	</div>
+<!-- Ends Here -->
+<script type="text/javascript">
+var TabbedPanels1 = new Spry.Widget.TabbedPanels("TabbedPanels1");
+
+$(document).ready(function(){
+	$('input[name="showpwd"]').click(function(){
+		if($(this).is(':checked')== true){
+			document.getElementById("password").setAttribute('type', 'text');
+		}
+		if($(this).is(':checked')== false){
+			document.getElementById("password").setAttribute('type', 'password');
+		}
+	});
+});
+</script>
+</body>
+
+<!-- Mirrored from www.highyield.co.in/cms/cms-login.php by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 06 Feb 2025 12:16:14 GMT -->
+</html>
